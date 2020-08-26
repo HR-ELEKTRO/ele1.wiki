@@ -21,7 +21,30 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [presentatie_wk6.pdf](presentaties/ELE10_Week6_slides.pdf)| Presentatie van week 6  |
 | [presentatie_wk7.pdf](presentaties/ELE10_Week7_slides.pdf)| Presentatie van week 7  |
 
+## Opdrachten theorie extra oefeningen
+
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
+| [ELE10 herhalingsopgaven 1](opgaven/ELE10_Herhalingsopgaven_1.pdf)| Extra opgaven 1  |
+| [ELE10 herhalingsopgaven 2](opgaven/ELE10_Herhalingsopgaven_2.pdf)| Extra opgaven 2  |
+| [ELE10 herhalingsopgaven 3](opgaven/ELE10_Herhalingsopgaven_3.pdf)| Extra opgaven 3  |
+| [ELE10 oefenopgaven Talstelsels negatieve getallen](opgaven/ELE10_Oefenopgaven_Talstelsels_negatieve_getallen.pdf)| Extra opgaven over talstelsels en negatieve getallen  |
+| [ELE10 oefenopgave STD](opgaven/ELE10_Oefenopgave_STD.pdf)| Oefen opgave state machine  |
+| [ELE10 oefenopgaven flip-flops](opgaven/ELE10_Oefenopgaven_FlipFlops.pdf)| Extra opgaven over flip-flops  |
+| [ELE10 oefenopgaven Karnaugh](opgaven/ELE10_Oefenopgaven_Karnaugh.pdf)| Extra opgaven Karnaugh diagrammen  |
+| [ELE10 oefenopgaven Poorten Algebra de-Morgan](opgaven/ELE10_Oefenopgaven_Poorten_Algebra_DeMorgan.pdf)| Extra opgaven over Boole algebra, logische poorten en de-Morgan  |
+| [ELE10 oefenopgaven SOP POS](opgaven/ELE10_Oefenopgaven_SOP_POS.pdf)| Extra opgaven Sum-of-Products Product-of-Sums  |
+| [ELE10 Tentamen T1 2018](opgaven/T1_2018_ELEELE10.pdf)| Oud tentamen T1 2018  |
+
+## Extra studiemateriaal
+
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
+| [Dictaat Inleiding Digitale Techniek](studiemateriaal/Dictaat_Inleiding_Digitale_Techniek.pdf)| Digitale Techniek deel 1: een inleiding in het ontwerpen van digitale systemen, Jesse op den Brouw  |
+| [Lessons in Electric Circuits - Digital](studiemateriaal/electric_circuits_volume5_digital_logic.pdf)| Lessons in Electric Circuits, Volume IV - Digital, Tony R. Kuphaldt  |
+
 ## Opdrachten Practicum Analoog
+
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [lab1_Wet_van_Ohm.pdf](practica/Lab1_Wet_van_Ohm.pdf)| Labopdracht van week 1  |
