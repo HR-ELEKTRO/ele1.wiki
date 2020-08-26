@@ -1,42 +1,42 @@
-# Welcome
+# ELE10 Basis Elektrotechniek 1
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+## Introductie
+In deze repository zijn de modulewijzer, de opdrachten en de PowerPoint presentaties opgenomen die bij de module ELE10 (Basis Elektrotechniek 1) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
-## Wiki features
+De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+## ELE10 Modulewijzer
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+2020/2021 versie: [Cursushandleiding_ELE10_2020.pdf](modulewijzer/cursushandleiding_ELE10_2020.pdf)
 
-Go ahead and try:
+## Presentaties
+.pdf van presentaties moeten nog toegevoegd worden.
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/ele10.git/wiki
-```
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
+| [presentatie_wk1.pdf](presentaties/ELE10_WK1_2020.pdf)| Presentatie van week 1  |
+| [presentatie_wk2.pdf](presentaties/ELE10_WK2_2020.pdf)| Presentatie van week 2  |
+| [presentatie_wk3.pdf](presentaties/ELE10_WK3_2020.pdf)| Presentatie van week 3  |
+| [presentatie_wk4.pdf](presentaties/ELE10_WK4_2020.pdf)| Presentatie van week 4  |
+| [presentatie_wk5.pdf](presentaties/ELE10_WK5_2020.pdf)| Presentatie van week 5  |
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+## Opdrachten Practicum Analoog
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
+| [lab1_Wet_van_Ohm.pdf](practica/lab1_Wet_van_Ohm.pdf)| Labopdracht van week 1  |
+| [lab2_Oscilloscoop.pdf](practica/lab2_Oscilloscoop.pdf)| Labopdracht van week 2  |
+| [lab3_Condensator.pdf](practica/lab3_Condensator.pdf)| Labopdracht van week 3  |
+| [lab4_Digitale_Gates.pdf](practica/lab4_Digitale_Gates.pdf)| Labopdracht van week 4  |
+| Proeftoets| Proeftoets voor practicum, wordt in week 5 uitgedeeld  |
+| [lab6_Diode.pdf](practica/lab6_Diode.pdf)| Labopdracht van week 6  |
+| [lab7_Wet_van_Ohm_2.pdf](practica/lab7_Wet_van_Ohm_2.pdf)| Labopdracht van week 7  |
+| [lab8_DAC.pdf](practica/lab8_DAC.pdf)| Labopdracht van week 8  |
 
-## Syntax highlighting
+## Opdrachten Practicum Digitaal
+Alle opdrachten voor het digitale practicum zijn in dit document te vinden: [labhandleiding_Digitaal.pdf](practica/labhandleiding_Digitaal.pdf)
 
+## LogiSim Simulatiepakket
+LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er voor iedere week opdrachten die met LogiSim gemaakt moeten worden.
+| [Handleiding_LogiSim.pdf](LogiSim/Handleiding_LogiSim.pdf)| korte handleiding van LogiSim  |
+| [LogiSim ELE10 Opdrachten.pdf](LogiSim/LogiSim_ELE10_Opdrachten.pdf)| Weekopdrachten voor LogiSim  |
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
