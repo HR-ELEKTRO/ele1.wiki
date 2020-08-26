@@ -37,8 +37,11 @@ Alle opdrachten voor het digitale practicum zijn in dit document te vinden: [lab
 
 ## LogiSim Simulatiepakket
 LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er voor iedere week opdrachten die met LogiSim gemaakt moeten worden.
+
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [Handleiding_LogiSim.pdf](LogiSim/Handleiding_LogiSim.pdf)| korte handleiding van LogiSim  |
-| [LogiSim ELE10 Opdrachten.pdf](LogiSim/LogiSim_ELE10_Opdrachten.pdf)| Weekopdrachten voor LogiSim  |
+| [LogiSim ELE10 Opdrachten.pdf](LogiSim/Logisim_ELE10_Opdrachten.pdf)| Weekopdrachten voor LogiSim  |
+
+
 
