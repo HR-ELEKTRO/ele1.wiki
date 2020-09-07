@@ -21,6 +21,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [presentatie_wk6.pdf](presentaties/ELE10_Week6_slides.pdf)| Presentatie van week 6  |
 | [presentatie_wk7.pdf](presentaties/ELE10_Week7_slides.pdf)| Presentatie van week 7  |
 
+ [Uitwerkingen opgaven H7 van Hambley boek (wordt wekelijks bijgewerkt)](opgaven/H7_Uitwerkingen.pdf) 
 ## Opdrachten theorie extra oefeningen
 
 | Pdf | Opmerkingen en verwijzingen |
