@@ -44,7 +44,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Dictaat Inleiding Digitale Techniek](studiemateriaal/Dictaat_Inleiding_Digitale_Techniek.pdf)| Digitale Techniek deel 1: een inleiding in het ontwerpen van digitale systemen, Jesse op den Brouw  |
 | [Lessons in Electric Circuits - Digital](studiemateriaal/electric_circuits_volume5_digital_logic.pdf)| Lessons in Electric Circuits, Volume IV - Digital, Tony R. Kuphaldt  |
 
-## Opdrachten Practicum Analoog
+## Opdrachten Practicum Algemene vaardigheden
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
@@ -67,6 +67,3 @@ LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er vo
 |---|---|
 | [Handleiding_LogiSim.pdf](LogiSim/Handleiding_LogiSim.pdf)| korte handleiding van LogiSim  |
 | [LogiSim ELE10 Opdrachten.pdf](LogiSim/Logisim_ELE10_Opdrachten.pdf)| Weekopdrachten voor LogiSim  |
-
-
-
