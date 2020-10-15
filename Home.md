@@ -54,7 +54,9 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [lab4_Digitale_Gates.pdf](practica/Lab4_Digitale_Gates.pdf)| Labopdracht van week 4  |
 | Proeftoets| Proeftoets voor practicum, wordt in week 5 uitgedeeld  |
 | [lab6_Diode.pdf](practica/Lab6_Diode.pdf)| Labopdracht van week 6  |
-| [lab7_Solderen_Versterker.pdf](practica/Lab7_Solderen_Versterker.pdf)| Labopdracht van week 7  |
+| [lab7_Solderen_Versterker.pdf](practica/Lab7_Solderen_Versterker.pdf)
+[Handleiding Solderen EN](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf)
+| Labopdracht van week 7  |
 | [lab7_Wet_van_Ohm_2.pdf](practica/Lab7_Wet_van_Ohm_2.pdf)| Labopdracht van week 8  |
 
 ## Opdrachten Practicum Digitaal
