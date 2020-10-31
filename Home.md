@@ -38,7 +38,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [ELE10 Tentamen T1 2018](opgaven/T1_2018_ELEELE10.pdf)| Oud tentamen T1 2018  |
 | [ELE10 Tentamen T1 2018 Uitwerkingen](opgaven/T1_2018_ELEELE10_uitwerking.pdf)| Oud tentamen T1 2018 uitwerkingen |
 | [ELE10 Tentamen T1 2019](opgaven/T1_2019_ELEELE10.pdf)| Oud tentamen T1 2019  |
-| [ELE10 Tentamen T1 2019 Uitwerkingen](opgaven/T1_2019_ELEELE10_uitwerking.pdf)| Oud tentamen T1 2019 uitwerkingen |
+| [ELE10 Tentamen T1 2019 Uitwerkingen](opgaven/T1_2019_ELEELE10_uitwerkingen.pdf)| Oud tentamen T1 2019 uitwerkingen |
 | [ELE10 Tentamen HT1 2019](opgaven/HT1_2019_ELEELE10.pdf)| Oud tentamen HT1 2019  |
 | [ELE10 Tentamen HT1 2019 Uitwerkingen](opgaven/HT1_2019_ELEELE10_uitwerking.pdf)| Oud tentamen HT1 2019 uitwerkingen |
 
