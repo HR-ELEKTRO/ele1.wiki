@@ -36,6 +36,11 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [ELE10 oefenopgaven Poorten Algebra de-Morgan](opgaven/ELE10_Oefenopgaven_Poorten_Algebra_DeMorgan.pdf)| Extra opgaven over Boole algebra, logische poorten en de-Morgan  |
 | [ELE10 oefenopgaven SOP POS](opgaven/ELE10_Oefenopgaven_SOP_POS.pdf)| Extra opgaven Sum-of-Products Product-of-Sums  |
 | [ELE10 Tentamen T1 2018](opgaven/T1_2018_ELEELE10.pdf)| Oud tentamen T1 2018  |
+| [ELE10 Tentamen T1 2018 Uitwerkingen](opgaven/T1_2018_ELEELE10_uitwerking.pdf)| Oud tentamen T1 2018 uitwerkingen |
+| [ELE10 Tentamen T1 2019](opgaven/T1_2019_ELEELE10.pdf)| Oud tentamen T1 2019  |
+| [ELE10 Tentamen T1 2019 Uitwerkingen](opgaven/T1_2019_ELEELE10_uitwerking.pdf)| Oud tentamen T1 2019 uitwerkingen |
+| [ELE10 Tentamen HT1 2019](opgaven/HT1_2019_ELEELE10.pdf)| Oud tentamen HT1 2019  |
+| [ELE10 Tentamen HT1 2019 Uitwerkingen](opgaven/HT1_2019_ELEELE10_uitwerking.pdf)| Oud tentamen HT1 2019 uitwerkingen |
 
 ## Extra studiemateriaal
 
