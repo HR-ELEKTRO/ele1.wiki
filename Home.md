@@ -35,12 +35,18 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [ELE10 oefenopgaven Karnaugh](opgaven/ELE10_Oefenopgaven_Karnaugh.pdf)| Extra opgaven Karnaugh diagrammen  |
 | [ELE10 oefenopgaven Poorten Algebra de-Morgan](opgaven/ELE10_Oefenopgaven_Poorten_Algebra_DeMorgan.pdf)| Extra opgaven over Boole algebra, logische poorten en de-Morgan  |
 | [ELE10 oefenopgaven SOP POS](opgaven/ELE10_Oefenopgaven_SOP_POS.pdf)| Extra opgaven Sum-of-Products Product-of-Sums  |
+
+## Oude tentamens
+| Pdf | Opmerkingen en verwijzingen |
+|---|---|
 | [ELE10 Tentamen T1 2018](opgaven/T1_2018_ELEELE10.pdf)| Oud tentamen T1 2018  |
-| [ELE10 Tentamen T1 2018 Uitwerkingen](opgaven/T1_2018_ELEELE10_uitwerking.pdf)| Oud tentamen T1 2018 uitwerkingen |
+| [ELE10 Tentamen T1 2018 Uitwerkingen](opgaven/T1_2018_ELEELE10_uitwerking.pdf)| tentamen T1 2018 uitwerkingen |
 | [ELE10 Tentamen T1 2019](opgaven/T1_2019_ELEELE10.pdf)| Oud tentamen T1 2019  |
-| [ELE10 Tentamen T1 2019 Uitwerkingen](opgaven/T1_2019_ELEELE10_uitwerkingen.pdf)| Oud tentamen T1 2019 uitwerkingen |
+| [ELE10 Tentamen T1 2019 Uitwerkingen](opgaven/T1_2019_ELEELE10_uitwerkingen.pdf)| tentamen T1 2019 uitwerkingen |
 | [ELE10 Tentamen HT1 2019](opgaven/HT1_2019_ELEELE10.pdf)| Oud tentamen HT1 2019  |
-| [ELE10 Tentamen HT1 2019 Uitwerkingen](opgaven/HT1_2019_ELEELE10_uitwerking.pdf)| Oud tentamen HT1 2019 uitwerkingen |
+| [ELE10 Tentamen HT1 2019 Uitwerkingen](opgaven/HT1_2019_ELEELE10_uitwerking.pdf)| tentamen HT1 2019 uitwerkingen |
+| [ELE10 Tentamen T1 2020](opgaven/T1_2020_ELEELE10.pdf)| Oud tentamen T1 2020  |
+| [ELE10 Tentamen T1 2020 Uitwerkingen](opgaven/T1_2020_ELEELE10_uitwerkingen.pdf)| tentamen T1 2020 uitwerkingen |
 
 ## Extra studiemateriaal
 
