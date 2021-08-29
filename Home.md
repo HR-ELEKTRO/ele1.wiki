@@ -5,9 +5,9 @@ In deze repository zijn de modulewijzer, de opdrachten en de PowerPoint presenta
 
 De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
 
-## ELE10 Modulewijzer
+## ELE10 Cursushandleiding
 
-2020/2021 versie: [Cursushandleiding_ELE10_2020.pdf](modulewijzer/cursushandleiding_ELE10_2020.pdf)
+2020/2021 versie: [Cursushandleiding_ELE10_2021.pdf](modulewijzer/cursushandleiding_ELE10_2021.pdf)
 
 ## Presentaties
 
@@ -21,7 +21,9 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | presentatie\_wk6.pdf | Presentatie van week 6  |
 | presentatie\_wk7.pdf | Presentatie van week 7  |
 
+## Uitwerkingen van een aantal opdrachten uit het boek
  [Uitwerkingen opgaven H7 van Hambley boek](opgaven/H7_Uitwerkingen.pdf) 
+
 ## Opdrachten theorie extra oefeningen
 
 | Pdf | Opmerkingen en verwijzingen |
@@ -55,21 +57,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Dictaat Inleiding Digitale Techniek](studiemateriaal/Dictaat_Inleiding_Digitale_Techniek.pdf)| Digitale Techniek deel 1: een inleiding in het ontwerpen van digitale systemen, Jesse op den Brouw  |
 | [Lessons in Electric Circuits - Digital](studiemateriaal/electric_circuits_volume5_digital_logic.pdf)| Lessons in Electric Circuits, Volume IV - Digital, Tony R. Kuphaldt  |
 
-## Opdrachten Practicum Algemene vaardigheden
-
-| Pdf | Opmerkingen en verwijzingen |
-|---|---|
-| [lab1_Wet_van_Ohm.pdf](practica/Lab1_Wet_van_Ohm.pdf)| Labopdracht van week 1  |
-| [lab2_Oscilloscoop.pdf](practica/Lab2_Oscilloscoop.pdf)| Labopdracht van week 2  |
-| [lab3_Condensator.pdf](practica/Lab3_Condensator.pdf)| Labopdracht van week 3  |
-| [lab4_Digitale_Gates.pdf](practica/Lab4_Digitale_Gates.pdf)| Labopdracht van week 4  |
-| Proeftoets| Proeftoets voor practicum, wordt in week 5 uitgedeeld  |
-| [lab6_Diode.pdf](practica/Lab6_Diode.pdf)| Labopdracht van week 6  |
-| [lab7_Solderen_Versterker.pdf](practica/Lab7_Solderen_Versterker.pdf), Handleiding Solderen [EN](https://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf), [NL](http://mightyohm.com/files/soldercomic/translations/FullSolderComic_DUTCH_20121127.pdf) | Labopdracht van week 7  |
-| [lab7_Wet_van_Ohm_2.pdf](practica/Lab7_Wet_van_Ohm_2.pdf)| Labopdracht van week 8  |
-
-## Opdrachten Practicum Digitaal
-Alle opdrachten voor het digitale practicum zijn in dit document te vinden: [labhandleiding_Digitaal.pdf](practica/Labhandleiding_Digitaal.pdf)
+## Practicumhandleiding
+Alle opdrachten voor het practicum zijn in dit document te vinden: [Practicumhandleiding_ELE10_2021.pdf](practica/Practicumhandleiding_ELE10_2021.pdf)
 
 ## LogiSim Simulatiepakket
 LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er voor iedere week opdrachten die met LogiSim gemaakt moeten worden.
@@ -77,4 +66,5 @@ LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er vo
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [Handleiding_LogiSim.pdf](LogiSim/Handleiding_LogiSim.pdf)| korte handleiding van LogiSim  |
-| [LogiSim ELE10 Opdrachten.pdf](LogiSim/Logisim_ELE10_Opdrachten.pdf)| Weekopdrachten voor LogiSim  |
+| [LogiSim_ELE10_Opdrachten.pdf](LogiSim/Logisim_ELE10_Opdrachten.pdf)| Weekopdrachten voor LogiSim  |
+
