@@ -7,7 +7,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## ELE10 Cursushandleiding
 
-2020/2021 versie: [Cursushandleiding_ELE10_2021.pdf](modulewijzer/cursushandleiding_ELE10_2021.pdf)
+2021/2022 versie: [Cursushandleiding_ELE10_2021.pdf](modulewijzer/cursushandleiding_ELE10_2021.pdf)
 
 ## Presentaties
 
