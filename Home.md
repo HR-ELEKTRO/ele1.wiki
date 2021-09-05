@@ -14,7 +14,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [presentatie_wk1.pdf](presentaties/ELE10_Week1_slides.pdf)| Presentatie van week 1  |
-| presentatie\_wk2.pdf | Presentatie van week 2  |
+| [presentatie_wk2.pdf](presentaties/ELE10_Week2_slides.pdf)| Presentatie van week 2  |
 | presentatie\_wk3.pdf | Presentatie van week 3  |
 | presentatie\_wk4.pdf | Presentatie van week 4  |
 | Proeftoets | Proeftoets theorie, wordt in week 5 uitgedeeld |
@@ -67,4 +67,3 @@ LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er vo
 |---|---|
 | [Handleiding_LogiSim.pdf](LogiSim/Handleiding_LogiSim.pdf)| korte handleiding van LogiSim  |
 | [LogiSim_ELE10_Opdrachten.pdf](LogiSim/Logisim_ELE10_Opdrachten.pdf)| Weekopdrachten voor LogiSim  |
-
