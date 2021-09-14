@@ -15,7 +15,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 |---|---|
 | [presentatie_wk1.pdf](presentaties/ELE10_Week1_slides.pdf)| Presentatie van week 1  |
 | [presentatie_wk2.pdf](presentaties/ELE10_Week2_slides.pdf)| Presentatie van week 2  |
-| presentatie\_wk3.pdf | Presentatie van week 3  |
+| [presentatie_wk3.pdf](presentaties/ELE10_Week3_slides.pdf)| Presentatie van week 3  |
 | presentatie\_wk4.pdf | Presentatie van week 4  |
 | Proeftoets | Proeftoets theorie, wordt in week 5 uitgedeeld |
 | presentatie\_wk6.pdf | Presentatie van week 6  |
