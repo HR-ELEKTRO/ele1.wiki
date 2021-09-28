@@ -60,6 +60,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 ## Practicumhandleiding
 Alle opdrachten voor het practicum zijn in dit document te vinden: [Practicumhandleiding_ELE10_2021.pdf](practica/Practicumhandleiding_ELE10_2021.pdf)
 
+Bij de soldeeropdracht is een bijlage beschikbaar: [ELE10_PCB_Versterker.pdf](practica/ELE10_PCB_Versterker.pdf)
+
 ## LogiSim Simulatiepakket
 LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er voor iedere week opdrachten die met LogiSim gemaakt moeten worden.
 
