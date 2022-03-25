@@ -14,12 +14,12 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [presentatie_wk1.pdf](presentaties/ELE10_Week1_slides.pdf)| Presentatie van week 1  |
-| presentatie\_wk2.pdf | Presentatie van week 2  |
-| presentatie\_wk3.pdf | Presentatie van week 3  |
-| presentatie\_wk4.pdf | Presentatie van week 4  |
+| [presentatie_wk2.pdf](presentaties/ELE10_Week2_slides.pdf)| Presentatie van week 2  |
+| [presentatie_wk3.pdf](presentaties/ELE10_Week3_slides.pdf)| Presentatie van week 3  |
+| [presentatie_wk4.pdf](presentaties/ELE10_Week4_slides.pdf)| Presentatie van week 4  |
 | Proeftoets | Proeftoets theorie, wordt in week 5 uitgedeeld |
-| presentatie\_wk6.pdf | Presentatie van week 6  |
-| presentatie\_wk7.pdf | Presentatie van week 7  |
+| [presentatie_wk6.pdf](presentaties/ELE10_Week6_slides.pdf)| Presentatie van week 6  |
+| [presentatie_wk7.pdf](presentaties/ELE10_Week7_slides.pdf)| Presentatie van week 7  |
 
 ## Uitwerkingen van een aantal opdrachten uit het boek
  [Uitwerkingen opgaven H7 van Hambley boek](opgaven/H7_Uitwerkingen.pdf) 
@@ -60,6 +60,8 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 ## Practicumhandleiding
 Alle opdrachten voor het practicum zijn in dit document te vinden: [Practicumhandleiding_ELE10_2021.pdf](practica/Practicumhandleiding_ELE10_2021.pdf)
 
+Bij de soldeeropdracht is een bijlage beschikbaar: [ELE10_PCB_Versterker.pdf](practica/ELE10_PCB_Versterker.pdf)
+
 ## LogiSim Simulatiepakket
 LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er voor iedere week opdrachten die met LogiSim gemaakt moeten worden.
 
@@ -67,4 +69,3 @@ LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er vo
 |---|---|
 | [Handleiding_LogiSim.pdf](LogiSim/Handleiding_LogiSim.pdf)| korte handleiding van LogiSim  |
 | [LogiSim_ELE10_Opdrachten.pdf](LogiSim/Logisim_ELE10_Opdrachten.pdf)| Weekopdrachten voor LogiSim  |
-
