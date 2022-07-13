@@ -7,7 +7,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## ELE10 Cursushandleiding
 
-2021/2022 versie: [Cursushandleiding_ELE10_2021.pdf](modulewijzer/cursushandleiding_ELE10_2021.pdf)
+2022/2023 versie: [Cursushandleiding_ELE10_2022.pdf](modulewijzer/cursushandleiding_ELE10_2022.pdf)
 
 ## Presentaties
 
@@ -49,6 +49,10 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [ELE10 Tentamen HT1 2019 Uitwerkingen](opgaven/HT1_2019_ELEELE10_uitwerking.pdf)| tentamen HT1 2019 uitwerkingen |
 | [ELE10 Tentamen T1 2020](opgaven/T1_2020_ELEELE10.pdf)| Oud tentamen T1 2020  |
 | [ELE10 Tentamen T1 2020 Uitwerkingen](opgaven/T1_2020_ELEELE10_uitwerkingen.pdf)| tentamen T1 2020 uitwerkingen |
+| [ELE10 Tentamen T1 2021](opgaven/T1_2021_ELEELE10.pdf)| Oud tentamen T1 2021  |
+| [ELE10 Tentamen T1 2021 Uitwerkingen](opgaven/T1_2021_ELEELE10_uitwerkingen.pdf)| tentamen T1 2021 uitwerkingen |
+| [ELE10 Tentamen HT1 2021](opgaven/HT1_2021_ELEELE10.pdf)| Oud tentamen HT1 2021  |
+| [ELE10 Tentamen HT1 2021 Uitwerkingen](opgaven/HT1_2021_ELEELE10_uitwerking.pdf)| tentamen HT1 2021 uitwerkingen |
 
 ## Extra studiemateriaal
 
