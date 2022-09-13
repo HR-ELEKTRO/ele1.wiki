@@ -1,11 +1,11 @@
 # ELE10 Basis Elektrotechniek 1
 
+[TOC]
+
 ## Introductie
 In deze repository zijn de modulewijzer, de opdrachten en de PowerPoint presentaties opgenomen die bij de module ELE10 (Basis Elektrotechniek 1) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
 De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
-
-[TOC]
 
 ## ELE10 Cursushandleiding
 
