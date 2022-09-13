@@ -5,6 +5,8 @@ In deze repository zijn de modulewijzer, de opdrachten en de PowerPoint presenta
 
 De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
 
+[TOC]
+
 ## ELE10 Cursushandleiding
 
 2022/2023 versie: [Cursushandleiding_ELE10_2022.pdf](modulewijzer/cursushandleiding_ELE10_2022.pdf)
