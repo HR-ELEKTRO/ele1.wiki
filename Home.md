@@ -9,7 +9,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## ELE10 Cursushandleiding
 
-2023-2024 versie: [Cursushandleiding_ELE10_2022.pdf](modulewijzer/cursushandleiding_ELE10_2023-2024.pdf)
+2023-2024 versie: [Cursushandleiding_ELE10_2023-2024.pdf](modulewijzer/cursushandleiding_ELE10_2023-2024.pdf)
 
 ## Presentaties
 
