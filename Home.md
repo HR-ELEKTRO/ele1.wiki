@@ -9,7 +9,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## ELE10 Cursushandleiding
 
-2022/2023 versie: [Cursushandleiding_ELE10_2022.pdf](modulewijzer/cursushandleiding_ELE10_2022.pdf)
+2023-2024 versie: [Cursushandleiding_ELE10_2022.pdf](modulewijzer/cursushandleiding_ELE10_2023-2024.pdf)
 
 ## Presentaties
 
@@ -64,9 +64,9 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Lessons in Electric Circuits - Digital](studiemateriaal/electric_circuits_volume5_digital_logic.pdf)| Lessons in Electric Circuits, Volume IV - Digital, Tony R. Kuphaldt  |
 
 ## Practicumhandleiding
-Alle opdrachten voor het practicum zijn in dit document te vinden: [Practicumhandleiding_ELE10_2022.pdf](practica/Practicumhandleiding_ELE10_2022.pdf)
+Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week erna: [Practicumhandleiding_ELE10_2023_Week1.pdf](practica/Practicumhandleiding_ELE10_2023_Week1.pdf)
 
-Bij de soldeeropdracht is een bijlage beschikbaar: [ELE10_PCB_Versterker.pdf](practica/ELE10_PCB_Versterker.pdf)
+<! --- Bij de soldeeropdracht is een bijlage beschikbaar: [ELE10_PCB_Versterker.pdf](practica/ELE10_PCB_Versterker.pdf) --- >
 
 ## LogiSim Simulatiepakket
 LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er voor iedere week opdrachten die met LogiSim gemaakt moeten worden.
