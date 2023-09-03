@@ -64,7 +64,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Lessons in Electric Circuits - Digital](studiemateriaal/electric_circuits_volume5_digital_logic.pdf)| Lessons in Electric Circuits, Volume IV - Digital, Tony R. Kuphaldt  |
 
 ## Practicumhandleiding
-Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week erna: [Practicumhandleiding_ELE10_2023-2024-Week1.pdf](practica/Practicumhandleiding_ELE10_2023-2024-Week1.pdf)
+Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week erna: [Practicumhandleiding_ELE10_2023-2024-Week2_1.pdf](practica/Practicumhandleiding_ELE10_2023-2024-Week2_1.pdf)
 
 <! --- Bij de soldeeropdracht is een bijlage beschikbaar: [ELE10_PCB_Versterker.pdf](practica/ELE10_PCB_Versterker.pdf) --- >
 
