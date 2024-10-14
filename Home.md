@@ -3,13 +3,13 @@
 [TOC]
 
 ## Introductie
-In deze repository zijn de modulewijzer, de opdrachten en de PowerPoint presentaties opgenomen die bij de module ELE10 (Basis Elektrotechniek 1) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
+In deze repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de module ELE10 (Basis Elektrotechniek 1) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
 De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
 
 ## ELE10 Cursushandleiding
 
-2023-2024 versie: [Cursushandleiding_ELE10_2023-2024.pdf](modulewijzer/cursushandleiding_ELE10_2023-2024.pdf)
+2024-2025 versie: [Cursushandleiding_ELE10_2024-2025.pdf](modulewijzer/cursushandleiding_ELE10_2024-2025.pdf)
 
 ## Presentaties
 
@@ -64,14 +64,12 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Lessons in Electric Circuits - Digital](studiemateriaal/electric_circuits_volume5_digital_logic.pdf)| Lessons in Electric Circuits, Volume IV - Digital, Tony R. Kuphaldt  |
 
 ## Practicumhandleiding
-Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week erna: [Practicumhandleiding_ELE10_2023-2024-Week3_2.pdf](practica/Practicumhandleiding_ELE10_2023-2024-Week3_2.pdf)
+Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week erna: [Practicumhandleiding_ELE10_2024-2025-Week1.pdf](practica/Practicumhandleiding_ELE10_2024-2025-Week1.pdf)
 
-<! --- Bij de soldeeropdracht is een bijlage beschikbaar: [ELE10_PCB_Versterker.pdf](practica/ELE10_PCB_Versterker.pdf) --- >
-
-## LogiSim Simulatiepakket
-LogiSim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er voor iedere week opdrachten die met LogiSim gemaakt moeten worden.
+## Logisim Simulatiepakket
+Logisim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er voor iedere week opdrachten die met Logisim gemaakt moeten worden.
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
-| [Handleiding_LogiSim.pdf](LogiSim/Handleiding_LogiSim.pdf)| korte handleiding van LogiSim  |
-| [LogiSim_ELE10_Opdrachten.pdf](LogiSim/Logisim_ELE10_Opdrachten.pdf)| Weekopdrachten voor LogiSim  |
+| [Handleiding_LogiSim.pdf](LogiSim/Handleiding_LogiSim.pdf)| korte handleiding van Logisim  |
+| [LogiSim_ELE10_Opdrachten.pdf](LogiSim/Logisim_ELE10_Opdrachten.pdf)| Weekopdrachten voor Logisim  |
