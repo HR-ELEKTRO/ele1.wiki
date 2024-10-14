@@ -68,7 +68,7 @@ Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week 
 
 | Kicad library voor ELE10 | Versie |
 |---|---|
-|[ELE_lib-kicad_sym](practica/ELE_lib.kicad_sym) | V1.0
+|[ELE_lib-kicad_sym](https://bitbucket.org/HR_ELEKTRO/ele10/downloads/ELE_lib.kicad_sym) | V1.0
 
 ## Logisim Simulatiepakket
 Logisim is een handig simulatiepakket voor digitale schakelingen. Ook zijn er voor iedere week opdrachten die met Logisim gemaakt moeten worden.
