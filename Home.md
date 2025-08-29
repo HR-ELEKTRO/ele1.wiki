@@ -9,7 +9,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## ELE10 Cursushandleiding
 
-2024-2025 versie: [Cursushandleiding_ELE10_2024-2025.pdf](modulewijzer/cursushandleiding_ELE10_2024-2025.pdf)
+2025-2026 versie: [Cursushandleiding_ELE10_2025-2026.pdf](modulewijzer/cursushandleiding_ELE10_2025-2026.pdf)
 
 ## Presentaties
 
@@ -64,7 +64,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Lessons in Electric Circuits - Digital](studiemateriaal/electric_circuits_volume5_digital_logic.pdf)| Lessons in Electric Circuits, Volume IV - Digital, Tony R. Kuphaldt  |
 
 ## Practicumhandleiding
-Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week erna: [Practicumhandleiding_ELE10_2024-2025-Week1.pdf](practica/Practicumhandleiding_ELE10_2024-2025-Week1.pdf)
+Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week erna: [Practicumhandleiding_ELE10_2025-2026.pdf](practica/Practicumhandleiding_ELE10_2025-2026.pdf)
 
 | Kicad library voor ELE10 | Versie |
 |---|---|
