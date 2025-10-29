@@ -1,3 +1,5 @@
+Let op: pdf documenten openen soms niet wanneer je er op klikt. Openen in een nieuw venster werkt wel.
+
 # ELE10 Basis Elektrotechniek 1
 
 [TOC]
