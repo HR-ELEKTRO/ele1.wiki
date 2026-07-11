@@ -1,15 +1,11 @@
-Let op: pdf documenten openen soms niet wanneer je er op klikt. Openen in een nieuw venster werkt wel.
-
-# ELE10 Basis Elektrotechniek 1
-
-[TOC]
+# ELE1 Basis Elektrotechniek 1
 
 ## Introductie
-In deze repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de module ELE10 (Basis Elektrotechniek 1) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
+In deze repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de module ELE1 (Basis Elektrotechniek 1) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
 De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
 
-## ELE10 Cursushandleiding
+## ELE1 Cursushandleiding
 
 2025-2026 versie: [Cursushandleiding_ELE10_2025-2026.pdf](modulewijzer/cursushandleiding_ELE10_2025-2026.pdf)
 
