@@ -7,7 +7,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 ## ELE1 Cursushandleiding
 
-2026-2027 versie: [Cursushandleiding_ELE11_2026-2027.pdf](modulewijzer/cursushandleiding_ELE10_2026-2027.pdf)
+2026-2027 versie: [Cursushandleiding_ELE11_2026-2027.pdf](modulewijzer/cursushandleiding_ELE11_2026-2027.pdf)
 
 ## Presentaties
 
