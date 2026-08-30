@@ -52,7 +52,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Lessons in Electric Circuits - Digital](studiemateriaal/electric_circuits_volume5_digital_logic.pdf)| Lessons in Electric Circuits, Volume IV - Digital, Tony R. Kuphaldt  |
 
 ## Practicumhandleiding
-Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week erna: [Practicumhandleiding_ELE1_2026-2027.pdf](practica/Practicumhandleiding_ELE1_2026-2027.pdf)
+[Practicumhandleiding_ELE1_2026-2027.pdf](practica/Practicumhandleiding_ELE1_2026-2027.pdf)
 
 | Kicad library voor ELE1 | Versie |
 |---|---|
