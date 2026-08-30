@@ -3,7 +3,11 @@
 ## Introductie
 In deze repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de module ELE1 (Basis Elektrotechniek 1) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
-De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
+De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom!
+
+## Voor je begint: pas je browserinstellingen aan!
+
+Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze te downloaden, *en dat wil je*, dan moet je de browserinstellingen aanpassen, zie [https://hrelektrotechniek.bitbucket.io/pdf/](https://hrelektrotechniek.bitbucket.io/pdf/). **Doe dat nu meteen!**
 
 ## ELE1 Cursushandleiding
 
