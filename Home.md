@@ -3,7 +3,11 @@
 ## Introductie
 In deze repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de module ELE1 (Basis Elektrotechniek 1) van de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt worden.
 
-De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een issue aan.
+De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom!
+
+## Voor je begint: pas je browserinstellingen aan!
+
+Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze te downloaden, *en dat wil je*, dan moet je de browserinstellingen aanpassen, zie [https://hrelektrotechniek.bitbucket.io/pdf/](https://hrelektrotechniek.bitbucket.io/pdf/). **Doe dat nu meteen!**
 
 ## ELE1 Cursushandleiding
 
@@ -13,13 +17,13 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
-| [presentatie_wk1.pdf](presentaties/ELE10_Week1_slides.pdf)| Presentatie van week 1  |
-| [presentatie_wk2.pdf](presentaties/ELE10_Week2_slides.pdf)| Presentatie van week 2  |
-| [presentatie_wk3.pdf](presentaties/ELE10_Week3_slides.pdf)| Presentatie van week 3  |
-| [presentatie_wk4.pdf](presentaties/ELE10_Week4_slides.pdf)| Presentatie van week 4  |
+| [presentatie_wk1.pdf](presentaties/ELE1_Week1_slides.pdf)   | Presentatie van week 1  |
+| [presentatie_wk2.pdf](presentaties/ELE10_Week2_slides.pdf)  | Presentatie van week 2  |
+| [presentatie_wk3.pdf](presentaties/ELE10_Week3_slides.pdf)  | Presentatie van week 3  |
+| [presentatie_wk4.pdf](presentaties/ELE10_Week4_slides.pdf)  | Presentatie van week 4  |
 | Proeftoets | Proeftoets theorie, wordt in week 5 uitgedeeld |
-| [presentatie_wk6.pdf](presentaties/ELE10_Week6_slides.pdf)| Presentatie van week 6  |
-| [presentatie_wk7.pdf](presentaties/ELE10_Week7_slides.pdf)| Presentatie van week 7  |
+| [presentatie_wk6.pdf](presentaties/ELE10_Week6_slides.pdf)  | Presentatie van week 6  |
+| [presentatie_wk7.pdf](presentaties/ELE10_Week7_slides.pdf)  | Presentatie van week 7  |
 
 ## Uitwerkingen van een aantal opdrachten uit het boek
  [Uitwerkingen opgaven H7 van Hambley boek](opgaven/H7_Uitwerkingen.pdf) 
@@ -52,7 +56,7 @@ De informatie in deze repository is zoals alle mensenwerk niet foutloos, verbete
 | [Lessons in Electric Circuits - Digital](studiemateriaal/electric_circuits_volume5_digital_logic.pdf)| Lessons in Electric Circuits, Volume IV - Digital, Tony R. Kuphaldt  |
 
 ## Practicumhandleiding
-Per week wordt de practicumhandleiding aangevuld met de opdrachten voor de week erna: [Practicumhandleiding_ELE1_2026-2027.pdf](practica/Practicumhandleiding_ELE1_2026-2027.pdf)
+[Practicumhandleiding_ELE1_2026-2027.pdf](practica/Practicumhandleiding_ELE1_2026-2027.pdf)
 
 | Kicad library voor ELE1 | Versie |
 |---|---|
