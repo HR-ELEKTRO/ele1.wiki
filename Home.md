@@ -18,7 +18,7 @@ Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
 | [presentatie_wk1.pdf](presentaties/ELE1_Week1_slides.pdf)   | Presentatie van week 1  |
-| [presentatie_wk2.pdf](presentaties/ELE10_Week2_slides.pdf)  | Presentatie van week 2  |
+| [presentatie_wk2.pdf](presentaties/ELE1_Week2_slides.pdf)  | Presentatie van week 2  |
 | [presentatie_wk3.pdf](presentaties/ELE10_Week3_slides.pdf)  | Presentatie van week 3  |
 | [presentatie_wk4.pdf](presentaties/ELE10_Week4_slides.pdf)  | Presentatie van week 4  |
 | Proeftoets | Proeftoets theorie, wordt in week 5 uitgedeeld |
