@@ -17,13 +17,13 @@ Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze
 
 | Pdf | Opmerkingen en verwijzingen |
 |---|---|
-| [presentatie_wk1.pdf](presentaties/ELE1_Week1_slides.pdf)   | Presentatie van week 1  |
-| [presentatie_wk2.pdf](presentaties/ELE10_Week2_slides.pdf)  | Presentatie van week 2  |
-| [presentatie_wk3.pdf](presentaties/ELE10_Week3_slides.pdf)  | Presentatie van week 3  |
-| [presentatie_wk4.pdf](presentaties/ELE10_Week4_slides.pdf)  | Presentatie van week 4  |
-| Proeftoets | Proeftoets theorie, wordt in week 5 uitgedeeld |
-| [presentatie_wk6.pdf](presentaties/ELE10_Week6_slides.pdf)  | Presentatie van week 6  |
-| [presentatie_wk7.pdf](presentaties/ELE10_Week7_slides.pdf)  | Presentatie van week 7  |
+| [presentatie_wk1.pdf](presentaties/ELE1_Week1_slides.pdf)   | Presentatie van week 1                         |
+| [presentatie_wk2.pdf](presentaties/ELE1_Week2_slides.pdf)   | Presentatie van week 2                         |
+| [presentatie_wk3.pdf](presentaties/ELE1_Week3_slides.pdf)   | Presentatie van week 3                         |
+| [presentatie_wk4.pdf](presentaties/ELE10_Week4_slides.pdf)  | Presentatie van week 4                         |
+| Proeftoets                                                  | Proeftoets theorie, wordt in week 5 uitgedeeld |
+| [presentatie_wk6.pdf](presentaties/ELE10_Week6_slides.pdf)  | Presentatie van week 6                         |
+| [presentatie_wk7.pdf](presentaties/ELE10_Week7_slides.pdf)  | Presentatie van week 7                         |
 
 ## Uitwerkingen van een aantal opdrachten uit het boek
  [Uitwerkingen opgaven H7 van Hambley boek](opgaven/H7_Uitwerkingen.pdf) 
