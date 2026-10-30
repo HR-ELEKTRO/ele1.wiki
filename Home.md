@@ -47,6 +47,8 @@ Als je de pdf-documenten op deze wiki wilt openen in de browser in plaats van ze
 |---|---|
 | [ELE10 Tentamen HT1 2021](opgaven/HT1_2021_ELEELE10.pdf)| Oud tentamen HT1 2021  |
 | [ELE10 Tentamen HT1 2021 Uitwerkingen](opgaven/HT1_2021_ELEELE10_uitwerking.pdf)| tentamen HT1 2021 uitwerkingen |
+| [ELE10 Tentamen T1 2025](opgaven/T1_2025_ELEELE10.pdf)| Oud tentamen T1 2025  |
+| [ELE10 Tentamen T1 2025 Uitwerkingen](opgaven/T1_2021_ELEELE10_uitwerking.pdf)| tentamen T1 2025 uitwerkingen |
 
 ## Extra studiemateriaal
 
